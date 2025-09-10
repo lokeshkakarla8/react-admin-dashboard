@@ -1,0 +1,390 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "role": "Admin",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=32&h=32&fit=crop&crop=face",
+      "status": "active",
+      "lastLogin": "2024-01-15T10:30:00Z",
+      "createdAt": "2023-06-15T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "role": "Manager",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=32&h=32&fit=crop&crop=face",
+      "status": "active",
+      "lastLogin": "2024-01-14T16:45:00Z",
+      "createdAt": "2023-07-20T09:15:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Mike Johnson",
+      "email": "mike@example.com",
+      "role": "User",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=32&h=32&fit=crop&crop=face",
+      "status": "active",
+      "lastLogin": "2024-01-13T14:20:00Z",
+      "createdAt": "2023-08-10T11:30:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Sarah Wilson",
+      "email": "sarah@example.com",
+      "role": "User",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=32&h=32&fit=crop&crop=face",
+      "status": "inactive",
+      "lastLogin": "2024-01-10T09:00:00Z",
+      "createdAt": "2023-09-05T13:45:00Z"
+    },
+    {
+      "id": 5,
+      "name": "David Brown",
+      "email": "david@example.com",
+      "role": "Manager",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=32&h=32&fit=crop&crop=face",
+      "status": "active",
+      "lastLogin": "2024-01-15T12:15:00Z",
+      "createdAt": "2023-10-12T10:20:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Widget",
+      "category": "Electronics",
+      "price": 299.99,
+      "stock": 150,
+      "status": "active",
+      "description": "High-quality premium widget with advanced features",
+      "createdAt": "2023-11-01T08:00:00Z",
+      "sales": 45
+    },
+    {
+      "id": 2,
+      "name": "Basic Widget",
+      "category": "Electronics",
+      "price": 99.99,
+      "stock": 300,
+      "status": "active",
+      "description": "Entry-level widget for basic needs",
+      "createdAt": "2023-11-05T10:30:00Z",
+      "sales": 120
+    },
+    {
+      "id": 3,
+      "name": "Deluxe Widget",
+      "category": "Electronics",
+      "price": 499.99,
+      "stock": 75,
+      "status": "active",
+      "description": "Top-tier widget with premium features",
+      "createdAt": "2023-11-10T14:15:00Z",
+      "sales": 25
+    },
+    {
+      "id": 4,
+      "name": "Smart Gadget",
+      "category": "Smart Home",
+      "price": 199.99,
+      "stock": 200,
+      "status": "active",
+      "description": "IoT-enabled smart gadget for home automation",
+      "createdAt": "2023-11-15T09:45:00Z",
+      "sales": 80
+    },
+    {
+      "id": 5,
+      "name": "Mini Widget",
+      "category": "Electronics",
+      "price": 49.99,
+      "stock": 500,
+      "status": "active",
+      "description": "Compact widget for portable use",
+      "createdAt": "2023-11-20T16:20:00Z",
+      "sales": 200
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "date": "2024-01-01",
+      "amount": 12500.00,
+      "products": 45,
+      "customers": 32
+    },
+    {
+      "id": 2,
+      "date": "2024-01-02",
+      "amount": 15200.00,
+      "products": 52,
+      "customers": 38
+    },
+    {
+      "id": 3,
+      "date": "2024-01-03",
+      "amount": 9800.00,
+      "products": 38,
+      "customers": 28
+    },
+    {
+      "id": 4,
+      "date": "2024-01-04",
+      "amount": 18700.00,
+      "products": 65,
+      "customers": 45
+    },
+    {
+      "id": 5,
+      "date": "2024-01-05",
+      "amount": 22100.00,
+      "products": 78,
+      "customers": 52
+    },
+    {
+      "id": 6,
+      "date": "2024-01-06",
+      "amount": 16800.00,
+      "products": 58,
+      "customers": 41
+    },
+    {
+      "id": 7,
+      "date": "2024-01-07",
+      "amount": 19500.00,
+      "products": 68,
+      "customers": 47
+    },
+    {
+      "id": 8,
+      "date": "2024-01-08",
+      "amount": 14200.00,
+      "products": 49,
+      "customers": 35
+    },
+    {
+      "id": 9,
+      "date": "2024-01-09",
+      "amount": 17800.00,
+      "products": 62,
+      "customers": 43
+    },
+    {
+      "id": 10,
+      "date": "2024-01-10",
+      "amount": 20300.00,
+      "products": 71,
+      "customers": 49
+    },
+    {
+      "id": 11,
+      "date": "2024-01-11",
+      "amount": 16500.00,
+      "products": 57,
+      "customers": 40
+    },
+    {
+      "id": 12,
+      "date": "2024-01-12",
+      "amount": 18900.00,
+      "products": 66,
+      "customers": 46
+    },
+    {
+      "id": 13,
+      "date": "2024-01-13",
+      "amount": 21100.00,
+      "products": 74,
+      "customers": 51
+    },
+    {
+      "id": 14,
+      "date": "2024-01-14",
+      "amount": 17600.00,
+      "products": 61,
+      "customers": 42
+    },
+    {
+      "id": 15,
+      "date": "2024-01-15",
+      "amount": 19800.00,
+      "products": 69,
+      "customers": 48
+    }
+  ],
+  "revenue": [
+    {
+      "id": 1,
+      "month": "Jan",
+      "amount": 125000.00,
+      "growth": 12.5
+    },
+    {
+      "id": 2,
+      "month": "Feb",
+      "amount": 142000.00,
+      "growth": 8.3
+    },
+    {
+      "id": 3,
+      "month": "Mar",
+      "amount": 138000.00,
+      "growth": -2.8
+    },
+    {
+      "id": 4,
+      "month": "Apr",
+      "amount": 156000.00,
+      "growth": 13.0
+    },
+    {
+      "id": 5,
+      "month": "May",
+      "amount": 168000.00,
+      "growth": 7.7
+    },
+    {
+      "id": 6,
+      "month": "Jun",
+      "amount": 175000.00,
+      "growth": 4.2
+    },
+    {
+      "id": 7,
+      "month": "Jul",
+      "amount": 189000.00,
+      "growth": 8.0
+    },
+    {
+      "id": 8,
+      "month": "Aug",
+      "amount": 195000.00,
+      "growth": 3.2
+    },
+    {
+      "id": 9,
+      "month": "Sep",
+      "amount": 182000.00,
+      "growth": -6.7
+    },
+    {
+      "id": 10,
+      "month": "Oct",
+      "amount": 201000.00,
+      "growth": 10.4
+    },
+    {
+      "id": 11,
+      "month": "Nov",
+      "amount": 218000.00,
+      "growth": 8.5
+    },
+    {
+      "id": 12,
+      "month": "Dec",
+      "amount": 235000.00,
+      "growth": 7.8
+    }
+  ],
+  "userDemographics": [
+    {
+      "id": 1,
+      "ageGroup": "18-25",
+      "count": 120,
+      "percentage": 24
+    },
+    {
+      "id": 2,
+      "ageGroup": "26-35",
+      "count": 180,
+      "percentage": 36
+    },
+    {
+      "id": 3,
+      "ageGroup": "36-45",
+      "count": 125,
+      "percentage": 25
+    },
+    {
+      "id": 4,
+      "ageGroup": "46-55",
+      "count": 50,
+      "percentage": 10
+    },
+    {
+      "id": 5,
+      "ageGroup": "55+",
+      "count": 25,
+      "percentage": 5
+    }
+  ],
+  "activityLog": [
+    {
+      "id": 1,
+      "action": "New user registered",
+      "user": "Alice Johnson",
+      "timestamp": "2024-01-15T14:30:00Z",
+      "type": "user"
+    },
+    {
+      "id": 2,
+      "action": "Product added",
+      "user": "John Doe",
+      "product": "Smart Widget Pro",
+      "timestamp": "2024-01-15T13:45:00Z",
+      "type": "product"
+    },
+    {
+      "id": 3,
+      "action": "User role updated",
+      "user": "Jane Smith",
+      "target": "Mike Johnson",
+      "timestamp": "2024-01-15T12:20:00Z",
+      "type": "user"
+    },
+    {
+      "id": 4,
+      "action": "Product stock updated",
+      "user": "David Brown",
+      "product": "Premium Widget",
+      "timestamp": "2024-01-15T11:15:00Z",
+      "type": "product"
+    },
+    {
+      "id": 5,
+      "action": "Report generated",
+      "user": "Sarah Wilson",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "type": "report"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "New user registration",
+      "message": "Alice Johnson has registered for an account",
+      "type": "info",
+      "read": false,
+      "timestamp": "2024-01-15T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Low stock alert",
+      "message": "Premium Widget is running low on stock (15 remaining)",
+      "type": "warning",
+      "read": false,
+      "timestamp": "2024-01-15T13:45:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Sales milestone",
+      "message": "Monthly sales target reached!",
+      "type": "success",
+      "read": true,
+      "timestamp": "2024-01-15T12:00:00Z"
+    }
+  ]
+}
