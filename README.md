@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Interactive Dashboard / Admin Panel
 
 A comprehensive full-stack admin dashboard built with React, TypeScript, TailwindCSS, and JSON Server.
@@ -243,3 +244,7 @@ For support and questions, please open an issue in the repository.
 ---
 
 **Built with ❤️ using React, TypeScript, and TailwindCSS**
+=======
+# react-admin-dashboard
+A modern, responsive admin dashboard built with React, TypeScript, and Tailwind CSS, featuring analytics, data visualization, CRUD operations, and mock API integration with JSON Server—ideal for business analytics or as a full-stack portfolio project.
+>>>>>>> 72038093bc1b04d79bfdaa57eb507fd6b8e971f4
